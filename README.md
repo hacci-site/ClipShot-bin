@@ -20,10 +20,11 @@
 ## 📦 Installation
 
 ### Download Binaries
-Check the [Latest Release](https://github.com/hacci-site/ClipShot-bin/releases/latest) for:
+Download from the [ClipShot page](https://linux.hacci.dev/tools/clipshot.html) (Japanese) or the [Latest Release](https://github.com/hacci-site/ClipShot-bin/releases/latest):
 - **AppImage**: Portable version, works on most distributions.
 - **.deb**: For Ubuntu, Debian, Linux Mint.
 - **.rpm**: For Fedora, openSUSE, RHEL.
+- **Flatpak**: Single-file bundle for any distribution.
 
 ## ⌨️ Shortcuts
 
@@ -67,10 +68,11 @@ See `LICENCE.txt` for details.
 ## 📦 インストール
 
 ### バイナリをダウンロード
-[最新のリリースページ](https://github.com/hacci-site/ClipShot-bin/releases/latest)から、お使いの環境に合わせたパッケージをダウンロードしてください。
+[ClipShot の配布ページ](https://linux.hacci.dev/tools/clipshot.html)、または[最新のリリースページ](https://github.com/hacci-site/ClipShot-bin/releases/latest)から、お使いの環境に合わせたパッケージをダウンロードしてください。
 - **AppImage**: インストール不要。実行権限を付与するだけで、多くのディストリビューションで動作します。
 - **.deb**: Ubuntu, Debian, Linux Mint向け。
 - **.rpm**: Fedora, openSUSE, RHEL向け。
+- **Flatpak**: ディストリビューションを問わず使える単一ファイルのバンドル。
 
 ## ⌨️ ショートカットキー
 
